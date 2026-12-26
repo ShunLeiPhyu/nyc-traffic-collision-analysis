@@ -67,3 +67,4 @@ The city updates this data often, so your numbers may be slightly different.
 ## My role
 
 This was a four-person group project at the University of Niagara Falls Canada (2026).
+**My contribution:** I helped decide what to analyze and planned the steps. I used AI tools to help write, review and debug code, and to suggest charts.
